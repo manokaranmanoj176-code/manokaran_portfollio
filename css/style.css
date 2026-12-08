@@ -954,7 +954,7 @@ html {
 /*Hero*/
 .hero {
     background-color: transparent;
-    background-image: url(../img/hero-bg3.jpg);
+    background-image: url(../img/hero-bg1.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -984,7 +984,7 @@ html {
 }
 .hero-text h1 {
     margin-bottom: 18px;
-    color: #333;
+    color: #FFF;
     font-weight: 800;
     font-size: 38px;
 }
@@ -992,7 +992,7 @@ html {
     font-size: 24px;
     font-weight: 600;
     margin-bottom: 45px;
-    color: #333;
+    color: #FFF;
 }
 .hero-btn {
     display: inline-block;
