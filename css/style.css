@@ -1647,9 +1647,10 @@ html {
 }
 
 
-/* Hero Background - Desktop */
+
+/* Desktop Hero Background */
 .hero {
-    background-image: url('../img/hero-1920x1200-portrait.jpg');
+    background-image: url('../img/hero-bg.jpg');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -1663,13 +1664,11 @@ html {
     .hero {
         background-size: cover;
         background-position: center center;
+        background-repeat: no-repeat;
         min-height: 100vh;
-        width: 100%;
     }
 
-    .single-education,
-    .education .row > div:nth-last-child(3) .single-education,
-    .education .row > div:nth-last-child(2) .single-education {
+    .single-education {
         margin-bottom: 30px;
     }
 
@@ -1691,7 +1690,6 @@ html {
     }
 
     .hero {
-        background-size: cover;
         background-position: center center;
         min-height: 100vh;
     }
