@@ -1646,21 +1646,53 @@ html {
     }
 }
 
+
+/* Hero Background - Desktop */
+.hero {
+    background-image: url('../img/hero-1920x1200-portrait.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Mobile Responsive */
 @media screen and (max-width: 600px) {
+
+    .hero {
+        background-size: cover;
+        background-position: center center;
+        min-height: 100vh;
+        width: 100%;
+    }
+
     .single-education,
     .education .row > div:nth-last-child(3) .single-education,
     .education .row > div:nth-last-child(2) .single-education {
         margin-bottom: 30px;
     }
+
     .education .row > div {
         width: 100%;
     }
 }
+
+/* Small Mobile */
 @media screen and (max-width: 500px) {
-    .grid-sizer, .portfolio-item {
+
+    .grid-sizer,
+    .portfolio-item {
         width: 100%;
     }
+
     .submit-btn {
         width: 75%;
+    }
+
+    .hero {
+        background-size: cover;
+        background-position: center center;
+        min-height: 100vh;
     }
 }
