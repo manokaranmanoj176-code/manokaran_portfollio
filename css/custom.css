@@ -15,6 +15,16 @@
     }
 }
 
+/* Keep vertical spacing clean for 4 items in the Education section */
+#education .row > div:nth-last-child(3) .single-education,
+#education .row > div:nth-last-child(2) .single-education {
+    margin-bottom: 45px;
+}
+
+#education .row > div:last-child .single-education {
+    margin-bottom: 0;
+}
+
 /* Projects Photo Gallery (matches Recent Work grid & hover border style) */
 .projects-wrap.section {
     padding-bottom: 0;
