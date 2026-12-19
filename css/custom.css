@@ -3,3 +3,108 @@
 |                     Place your custom styles here                        |
 |--------------------------------------------------------------------------|
 */
+
+/* Keep 8 header nav items comfortably on one line on desktop */
+.primary-nav .menu-item {
+    margin-right: 28px;
+}
+
+@media (max-width: 1199px) and (min-width: 992px) {
+    .primary-nav .menu-item {
+        margin-right: 20px;
+    }
+}
+
+/* Projects Photo Gallery (matches Recent Work grid & hover border style) */
+.projects-wrap.section {
+    padding-bottom: 0;
+}
+
+.projects-gallery {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-left: -15px;
+    margin-right: -15px;
+}
+
+.project-photo-item {
+    width: 33.333333%;
+    padding: 15px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.project-photo-item a {
+    display: block;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e6e9f2;
+}
+
+.project-photo-item a:before,
+.project-photo-item a:after {
+    content: '';
+    position: absolute;
+    height: 60%;
+    width: 60%;
+    z-index: 2;
+    opacity: 0;
+    border: 2px solid #fff;
+    pointer-events: none;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+
+.project-photo-item a:before {
+    border-bottom: 0;
+    border-left: 0;
+    top: 5%;
+    right: 5%;
+}
+
+.project-photo-item a:after {
+    border-top: 0;
+    border-right: 0;
+    bottom: 5%;
+    left: 5%;
+}
+
+.project-photo-item a:hover:before,
+.project-photo-item a:hover:after {
+    height: 90%;
+    width: 90%;
+    opacity: 1;
+}
+
+.project-photo-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.project-photo-item .hover-text {
+    text-align: center;
+    z-index: 1;
+}
+
+@media (max-width: 991px) {
+    .project-photo-item {
+        width: 50%;
+    }
+}
+
+@media (max-width: 500px) {
+    .project-photo-item {
+        width: 100%;
+    }
+}
